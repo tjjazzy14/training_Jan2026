@@ -25,7 +25,12 @@ print(df_tuple)
 # # You can install it using pip if you haven't already:
 # # pip install numpy
 
-df_np =df.to_numpy()
+#Define a DataFrame and convert it to a NumPy array
+df = Dataframe({'Column1': [10, 20, 30],
+'Column2': [40, 50, 60],
+'Column3': [70, 80, 90]})
+
+df_np = df.to_numpy()
 print("DataFrame to NumPy Array Type:", type(df_np))
 print(df_np)
 # DataFrame to NumPy Array Type: <class 'numpy.ndarray'>
