@@ -22,12 +22,18 @@ This training program is designed to strengthen your expertise in:
 
 ```
 training_Jan2026/
+├── lessons/
+│   ├── lesson1_data_structures_manipulation.py    # Data structures & manipulation
+│   ├── lesson2_pandas_numpy_advanced.py           # Advanced Pandas & NumPy
+│   ├── lesson3_cloud_data_architecture.py         # Cloud data architecture
+│   ├── lesson4_performance_optimization.py        # Performance optimization
+│   └── lesson5_production_ready_code.py           # Production-ready code
 ├── training_arrary_list_tuple/
-│   ├── training1.py              # NumPy array, list, and tuple conversions
-│   └── dataframe_tutorial.py     # Comprehensive pandas DataFrame guide
-├── .gitignore                     # Git ignore configuration
-├── requirements.txt               # Python dependencies
-└── README.md                      # This file
+│   ├── training1.py                               # NumPy array, list, and tuple conversions
+│   └── dataframe_tutorial.py                      # Comprehensive pandas DataFrame guide
+├── .gitignore                                      # Git ignore configuration
+├── requirements.txt                                # Python dependencies
+└── README.md                                       # This file
 ```
 
 ## 🛠️ Prerequisites
@@ -80,7 +86,99 @@ python training_arrary_list_tuple/dataframe_tutorial.py
 
 ## 📖 Training Modules
 
-### Module 1: Data Structure Fundamentals
+### 🎓 Core Lessons (New!)
+
+Comprehensive lessons covering all training objectives:
+
+#### Lesson 1: Data Structures & Manipulation
+**File:** `lessons/lesson1_data_structures_manipulation.py`
+
+Master Python fundamentals including arrays, lists, tuples, and DataFrames:
+- Python native data structures (lists, tuples, dictionaries, sets)
+- NumPy arrays and operations
+- Pandas DataFrames basics
+- Performance comparisons
+- Best practices and exercises
+
+**Run the lesson:**
+```bash
+python lessons/lesson1_data_structures_manipulation.py
+```
+
+#### Lesson 2: Pandas & NumPy Advanced Techniques
+**File:** `lessons/lesson2_pandas_numpy_advanced.py`
+
+Advanced data manipulation and analysis techniques:
+- Advanced NumPy techniques (reshaping, stacking, linear algebra)
+- Multi-level indexing in Pandas
+- Advanced grouping and aggregation
+- Pivot tables and cross-tabulation
+- Time series operations
+- Data cleaning and transformation
+- Performance optimization strategies
+
+**Run the lesson:**
+```bash
+python lessons/lesson2_pandas_numpy_advanced.py
+```
+
+#### Lesson 3: Cloud Data Architecture
+**File:** `lessons/lesson3_cloud_data_architecture.py`
+
+Best practices for designing scalable data pipelines:
+- Cloud data architecture fundamentals
+- Data lake vs data warehouse strategies
+- ETL vs ELT patterns
+- Data pipeline design and components
+- Partitioning strategies
+- Data quality framework
+- Monitoring and observability
+
+**Run the lesson:**
+```bash
+python lessons/lesson3_cloud_data_architecture.py
+```
+
+#### Lesson 4: Performance Optimization
+**File:** `lessons/lesson4_performance_optimization.py`
+
+Efficient data processing and transformation strategies:
+- Performance measurement and profiling
+- Data structure optimization
+- Pandas performance techniques (vectorization, dtypes)
+- I/O optimization (file formats, chunking)
+- Algorithm optimization (avoiding nested loops)
+- Caching and memoization
+- Parallel processing patterns
+
+**Run the lesson:**
+```bash
+python lessons/lesson4_performance_optimization.py
+```
+
+#### Lesson 5: Production-Ready Code
+**File:** `lessons/lesson5_production_ready_code.py`
+
+Writing maintainable, testable data engineering solutions:
+- Code organization and project structure
+- Structured logging and monitoring
+- Error handling and resilience
+- Configuration management
+- Data validation frameworks
+- Testing strategies (unit, integration)
+- Documentation best practices
+- Security and deployment
+
+**Run the lesson:**
+```bash
+python lessons/lesson5_production_ready_code.py
+```
+
+---
+
+### 📚 Foundational Tutorials
+
+#### Tutorial 1: Data Structure Fundamentals
 **File:** `training_arrary_list_tuple/training1.py`
 
 Learn how to work with Python's core data structures:
@@ -89,12 +187,12 @@ Learn how to work with Python's core data structures:
 - Understanding type differences and use cases
 - Performance considerations for each data structure
 
-**Run the module:**
+**Run the tutorial:**
 ```bash
 python training_arrary_list_tuple/training1.py
 ```
 
-### Module 2: Pandas DataFrame Mastery
+#### Tutorial 2: Pandas DataFrame Mastery
 **File:** `training_arrary_list_tuple/dataframe_tutorial.py`
 
 Comprehensive guide covering 10 different methods to create and manipulate DataFrames:
@@ -110,7 +208,7 @@ Comprehensive guide covering 10 different methods to create and manipulate DataF
 9. **Common Operations** - Statistics, aggregations, and transformations
 10. **Performance Optimization** - Efficient data processing techniques
 
-**Run the module:**
+**Run the tutorial:**
 ```bash
 python training_arrary_list_tuple/dataframe_tutorial.py
 ```
@@ -177,13 +275,46 @@ cd training_Jan2026
 
 ## 📊 Learning Path
 
-For optimal learning experience, follow this sequence:
+For optimal learning experience, follow this comprehensive sequence:
 
-1. **Week 1**: Review Python fundamentals and data structures
-2. **Week 2**: Master NumPy arrays and operations
-3. **Week 3**: Deep dive into Pandas DataFrames
-4. **Week 4**: Apply concepts to real-world scenarios
-5. **Week 5+**: Build production-ready data pipelines
+### Phase 1: Fundamentals (Weeks 1-2)
+1. **Week 1**: 
+   - Complete Tutorial 1: Data Structure Fundamentals
+   - Complete Lesson 1: Data Structures & Manipulation
+   - Practice exercises from both modules
+   
+2. **Week 2**: 
+   - Complete Tutorial 2: Pandas DataFrame Mastery
+   - Begin Lesson 2: Pandas & NumPy Advanced Techniques
+   - Work on data manipulation exercises
+
+### Phase 2: Advanced Techniques (Weeks 3-4)
+3. **Week 3**: 
+   - Complete Lesson 2: Pandas & NumPy Advanced Techniques
+   - Start Lesson 3: Cloud Data Architecture
+   - Design a sample data pipeline
+   
+4. **Week 4**: 
+   - Complete Lesson 3: Cloud Data Architecture
+   - Begin Lesson 4: Performance Optimization
+   - Optimize existing code samples
+
+### Phase 3: Production Readiness (Weeks 5-6)
+5. **Week 5**: 
+   - Complete Lesson 4: Performance Optimization
+   - Begin Lesson 5: Production-Ready Code
+   - Build a complete ETL pipeline
+
+6. **Week 6**: 
+   - Complete Lesson 5: Production-Ready Code
+   - Work on capstone project
+   - Apply all learned concepts
+
+### Ongoing
+- Regular code reviews with peers
+- Contribute to team data engineering projects
+- Stay updated with industry best practices
+- Participate in monthly data engineering workshops
 
 ## 🤝 Contributing
 
@@ -231,10 +362,11 @@ This training material is proprietary to TRM Cloudata and intended for internal 
 ## 🌟 Next Steps
 
 1. ✅ Set up your development environment
-2. ✅ Complete Module 1: Data Structure Fundamentals
-3. ✅ Complete Module 2: Pandas DataFrame Mastery
-4. ⏭️ Proceed to advanced modules (coming soon)
-5. ⏭️ Work on capstone project
+2. ✅ Complete foundational tutorials (training1.py, dataframe_tutorial.py)
+3. ✅ Work through all 5 comprehensive lessons
+4. ✅ Complete exercises in each lesson
+5. ⏭️ Build your capstone project
+6. ⏭️ Apply learnings to production data pipelines
 
 ---
 
