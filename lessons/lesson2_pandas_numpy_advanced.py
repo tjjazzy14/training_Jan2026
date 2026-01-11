@@ -55,13 +55,13 @@ split = np.split(arr, 3)
 print(f"\nOriginal: {arr}")
 print(f"Split into 3: {split}")
 
-# 1.2 Advanced Indexing and Boolean Operations
-print("\n\n1.2 ADVANCED INDEXING AND BOOLEAN OPERATIONS")
-print("-" * 80)
+# TODO # 1.2 Advanced Indexing and Boolean Operations
+# print("\n\n1.2 ADVANCED INDEXING AND BOOLEAN OPERATIONS")
+# print("-" * 80)
 
-# Multi-dimensional boolean indexing
-data = np.random.randint(1, 100, (5, 5))
-print(f"Data matrix:\n{data}")
+# TODO # Multi-dimensional boolean indexing
+# data = np.random.randint(1, 100, (5, 5))
+# print(f"Data matrix:\n{data}")
 
 # Find elements > 50
 mask = data > 50

@@ -9,3 +9,8 @@ __pycache__/
 *.egg-info/
 dist/
 build/
+
+# Exclude specific lesson file
+lessons/lesson5_production_ready_code.py
+
+*.\training_Jan2026\lessons\lesson5_production_ready_code.py
